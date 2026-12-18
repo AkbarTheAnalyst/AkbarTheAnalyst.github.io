@@ -648,6 +648,10 @@
     <ul class="news-list">
       <li>
         <span class="news-date">Dec 2026</span>
+        <span class="news-text">PINO thermal ranking paper is published online, open access, in <em>Scientific Reports</em> (<a href="https://doi.org/10.1038/s41598-026-81498-7" target="_blank" rel="noopener">doi:10.1038/s41598-026-81498-7</a>).</span>
+      </li>
+      <li>
+        <span class="news-date">Dec 2026</span>
         <span class="news-text">Completed MS Applied Mathematics at NED University (4 December 2026, CGPA 3.44/4.00).</span>
       </li>
       <li>
@@ -750,22 +754,24 @@
     </article>
 
     <article class="pub-card" id="pub-2">
-      <div class="pub-head"><span class="pub-num">[2]</span><span class="pub-status">Accepted</span></div>
+      <div class="pub-head"><span class="pub-num">[2]</span><span class="pub-status">Published</span></div>
       <h3 class="pub-title">A Physics-Informed Neural Operator for Thermal Ranking of Low-Cost Wall Materials in Hot-Dry Climates</h3>
       <p class="pub-authors"><strong>Muhammad Akbar Khan</strong>, Fahim Raees and Ubaida Fatima</p>
-      <p class="pub-venue">Scientific Reports (Springer Nature), submitted July 2026, accepted November 2026</p>
+      <p class="pub-venue">Scientific Reports (Springer Nature), 2026. Published online 17 December 2026 (Article in Press). Open access, CC BY 4.0</p>
       <p class="pub-details">
-        A two-stage framework: a Crank&ndash;Nicolson finite-difference solver under diurnal solar forcing, and a PINO/FNO
-        surrogate for parametric thermal analysis of five indigenous Sindh wall materials over a nine-dimensional parameter
-        space (1500 Latin hypercube samples). The PINO reaches 0.201&thinsp;K mean absolute error on peak inner-surface
-        temperature and preserves the solver's material ranking exactly. Trained on 150 samples it matches a data-only FNO
-        trained on 300, and it reproduces the ISO&nbsp;13786 time lag and decrement factor to within 0.99&thinsp;h and 0.010.
+        A Crank&ndash;Nicolson finite-difference solver, verified against an exact periodic solution, generates 1500
+        periodic-day solutions across a nine-dimensional parameter space, and a PINO learns the parameter-to-solution
+        operator for five low-cost indigenous wall materials. The PINO predicts peak inner-surface temperature with
+        0.167&thinsp;K mean absolute error, 25% below a data-only FNO; trained on 300 samples it matches an FNO trained on
+        1200. Clay&ndash;straw adobe gives the best cost&ndash;performance index among widely available materials, and the
+        ranking holds across climate conditions and under Monte Carlo uncertainty in material properties and cost.
       </p>
       <figure class="pub-figure">
         <img src="figures/pino-thermal-fields.png" alt="Wall temperature fields over 24 hours from the finite-difference solver, FNO and PINO" loading="lazy">
         <figcaption>Temperature through the wall over a diurnal cycle: finite-difference ground truth, data-only FNO and PINO.</figcaption>
       </figure>
       <div class="pub-links">
+        <a href="https://doi.org/10.1038/s41598-026-81498-7" target="_blank" rel="noopener" class="pub-link">Paper</a>
         <a href="https://arxiv.org/abs/2607.25668" target="_blank" rel="noopener" class="pub-link">arXiv</a>
       </div>
     </article>
